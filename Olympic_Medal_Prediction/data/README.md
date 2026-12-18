@@ -1,3 +1,0 @@
-# Dataset setup
-
-The notebook uses **athlete_events.csv** (271,116 rows and 15 columns). The raw CSV was not supplied with the notebook and is not bundled here. A matching published dataset is [120 Years of Olympic History: Athletes and Results](https://www.kaggle.com/datasets/heesoo37/120-years-of-olympic-history-athletes-and-results). The precise source/download version used in the original notebook is not recorded. Download the CSV and place it at `data/athlete_events.csv`; verify its shape before reproducing the run. Follow the dataset's terms of use. Do not commit it unless redistribution is permitted.
