@@ -1,0 +1,8 @@
+test_counts (test_results.TestReportedResults.test_counts) ... ok
+test_figures (test_results.TestReportedResults.test_figures) ... ok
+test_source_syntax (test_results.TestReportedResults.test_source_syntax) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.021s
+
+OK

@@ -1,0 +1,25 @@
+{
+  "source": "Saved notebook outputs; no fresh model training performed",
+  "raw_rows": 271116,
+  "raw_columns": 15,
+  "duplicates_removed": 1385,
+  "clean_rows": 269731,
+  "train_rows": 233830,
+  "test_rows": 35901,
+  "train_years": "1896\u20132008",
+  "test_years": "2010\u20132016",
+  "test_no_medal": 30820,
+  "test_medal": 5081,
+  "logistic_confusion_matrix": [
+    [
+      23027,
+      7793
+    ],
+    [
+      1809,
+      3272
+    ]
+  ],
+  "baseline_accuracy": 0.8584719088604774,
+  "baseline_medal_recall": 0.0
+}

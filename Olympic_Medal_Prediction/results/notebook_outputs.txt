@@ -1,0 +1,419 @@
+--- Original cell 2 ---
+   ID                      Name Sex   Age  Height  Weight            Team  \
+0   1                 A Dijiang   M  24.0   180.0    80.0           China   
+1   2                  A Lamusi   M  23.0   170.0    60.0           China   
+2   3       Gunnar Nielsen Aaby   M  24.0     NaN     NaN         Denmark   
+3   4      Edgar Lindenau Aabye   M  34.0     NaN     NaN  Denmark/Sweden   
+4   5  Christine Jacoba Aaftink   F  21.0   185.0    82.0     Netherlands   
+
+   NOC        Games  Year  Season       City          Sport  \
+0  CHN  1992 Summer  1992  Summer  Barcelona     Basketball   
+1  CHN  2012 Summer  2012  Summer     London           Judo   
+2  DEN  1920 Summer  1920  Summer  Antwerpen       Football   
+3  DEN  1900 Summer  1900  Summer      Paris     Tug-Of-War   
+4  NED  1988 Winter  1988  Winter    Calgary  Speed Skating   
+
+                              Event Medal  
+0       Basketball Men's Basketball   NaN  
+1      Judo Men's Extra-Lightweight   NaN  
+2           Football Men's Football   NaN  
+3       Tug-Of-War Men's Tug-Of-War  Gold  
+4  Speed Skating Women's 500 metres   NaN  
+
+--- Original cell 3 ---
+Number of rows: 271116
+Number of columns: 15
+
+
+--- Original cell 4 ---
+<class 'pandas.core.frame.DataFrame'>
+RangeIndex: 271116 entries, 0 to 271115
+Data columns (total 15 columns):
+ #   Column  Non-Null Count   Dtype  
+---  ------  --------------   -----  
+ 0   ID      271116 non-null  int64  
+ 1   Name    271116 non-null  object 
+ 2   Sex     271116 non-null  object 
+ 3   Age     261642 non-null  float64
+ 4   Height  210945 non-null  float64
+ 5   Weight  208241 non-null  float64
+ 6   Team    271116 non-null  object 
+ 7   NOC     271116 non-null  object 
+ 8   Games   271116 non-null  object 
+ 9   Year    271116 non-null  int64  
+ 10  Season  271116 non-null  object 
+ 11  City    271116 non-null  object 
+ 12  Sport   271116 non-null  object 
+ 13  Event   271116 non-null  object 
+ 14  Medal   39783 non-null   object 
+dtypes: float64(3), int64(2), object(10)
+memory usage: 31.0+ MB
+
+
+--- Original cell 5 ---
+                  ID            Age         Height         Weight  \
+count  271116.000000  261642.000000  210945.000000  208241.000000   
+mean    68248.954396      25.556898     175.338970      70.702393   
+std     39022.286345       6.393561      10.518462      14.348020   
+min         1.000000      10.000000     127.000000      25.000000   
+25%     34643.000000      21.000000     168.000000      60.000000   
+50%     68205.000000      24.000000     175.000000      70.000000   
+75%    102097.250000      28.000000     183.000000      79.000000   
+max    135571.000000      97.000000     226.000000     214.000000   
+
+                Year  
+count  271116.000000  
+mean     1978.378480  
+std        29.877632  
+min      1896.000000  
+25%      1960.000000  
+50%      1988.000000  
+75%      2002.000000  
+max      2016.000000  
+
+--- Original cell 6 ---
+                        Name     Sex           Team     NOC        Games  \
+count                 271116  271116         271116  271116       271116   
+unique                134732       2           1184     230           51   
+top     Robert Tait McKenzie       M  United States     USA  2000 Summer   
+freq                      58  196594          17847   18853        13821   
+
+        Season    City      Sport                    Event  Medal  
+count   271116  271116     271116                   271116  39783  
+unique       2      42         66                      765      3  
+top     Summer  London  Athletics  Football Men's Football   Gold  
+freq    222552   22426      38624                     5733  13372  
+
+--- Original cell 7 ---
+        Missing Values  Percentage
+Medal           231333   85.326207
+Weight           62875   23.191180
+Height           60171   22.193821
+Age               9474    3.494445
+Sex                  0    0.000000
+ID                   0    0.000000
+Name                 0    0.000000
+Team                 0    0.000000
+NOC                  0    0.000000
+Year                 0    0.000000
+Games                0    0.000000
+Season               0    0.000000
+City                 0    0.000000
+Sport                0    0.000000
+Event                0    0.000000
+
+--- Original cell 8 ---
+Duplicate rows: 1385
+
+
+--- Original cell 9 ---
+(271116, 15)
+
+--- Original cell 10 ---
+<class 'pandas.core.frame.DataFrame'>
+RangeIndex: 271116 entries, 0 to 271115
+Data columns (total 15 columns):
+ #   Column  Non-Null Count   Dtype  
+---  ------  --------------   -----  
+ 0   ID      271116 non-null  int64  
+ 1   Name    271116 non-null  object 
+ 2   Sex     271116 non-null  object 
+ 3   Age     261642 non-null  float64
+ 4   Height  210945 non-null  float64
+ 5   Weight  208241 non-null  float64
+ 6   Team    271116 non-null  object 
+ 7   NOC     271116 non-null  object 
+ 8   Games   271116 non-null  object 
+ 9   Year    271116 non-null  int64  
+ 10  Season  271116 non-null  object 
+ 11  City    271116 non-null  object 
+ 12  Sport   271116 non-null  object 
+ 13  Event   271116 non-null  object 
+ 14  Medal   39783 non-null   object 
+dtypes: float64(3), int64(2), object(10)
+memory usage: 31.0+ MB
+
+
+--- Original cell 11 ---
+                  ID            Age         Height         Weight  \
+count  271116.000000  261642.000000  210945.000000  208241.000000   
+mean    68248.954396      25.556898     175.338970      70.702393   
+std     39022.286345       6.393561      10.518462      14.348020   
+min         1.000000      10.000000     127.000000      25.000000   
+25%     34643.000000      21.000000     168.000000      60.000000   
+50%     68205.000000      24.000000     175.000000      70.000000   
+75%    102097.250000      28.000000     183.000000      79.000000   
+max    135571.000000      97.000000     226.000000     214.000000   
+
+                Year  
+count  271116.000000  
+mean     1978.378480  
+std        29.877632  
+min      1896.000000  
+25%      1960.000000  
+50%      1988.000000  
+75%      2002.000000  
+max      2016.000000  
+
+--- Original cell 12 ---
+Medal
+Gold      13372
+Bronze    13295
+Silver    13116
+Name: count, dtype: int64
+
+--- Original cell 13 ---
+Medal
+Gold      33.612347
+Bronze    33.418797
+Silver    32.968856
+Name: proportion, dtype: float64
+
+--- Original cell 14 ---
+<Figure size 800x500 with 1 Axes>
+
+--- Original cell 15 ---
+<Figure size 800x500 with 1 Axes>
+
+--- Original cell 16 ---
+<Figure size 1200x600 with 1 Axes>
+
+--- Original cell 17 ---
+<Figure size 1200x600 with 1 Axes>
+
+--- Original cell 18 ---
+<Figure size 1000x600 with 1 Axes>
+
+--- Original cell 19 ---
+<Figure size 900x600 with 1 Axes>
+
+--- Original cell 20 ---
+<Figure size 900x600 with 1 Axes>
+
+--- Original cell 22 ---
+Original dataset: (271116, 16)
+Working dataset: (271116, 16)
+
+
+--- Original cell 23 ---
+                       Name          Sport Medal  Medal_Won
+0                 A Dijiang     Basketball   NaN          0
+1                  A Lamusi           Judo   NaN          0
+2       Gunnar Nielsen Aaby       Football   NaN          0
+3      Edgar Lindenau Aabye     Tug-Of-War  Gold          1
+4  Christine Jacoba Aaftink  Speed Skating   NaN          0
+5  Christine Jacoba Aaftink  Speed Skating   NaN          0
+6  Christine Jacoba Aaftink  Speed Skating   NaN          0
+7  Christine Jacoba Aaftink  Speed Skating   NaN          0
+8  Christine Jacoba Aaftink  Speed Skating   NaN          0
+9  Christine Jacoba Aaftink  Speed Skating   NaN          0
+
+--- Original cell 24 ---
+Medal_Won
+0    231333
+1     39783
+Name: count, dtype: int64
+
+Percentage distribution:
+Medal_Won
+0    85.326207
+1    14.673793
+Name: proportion, dtype: float64
+
+
+--- Original cell 25 ---
+Duplicates before: 1385
+Duplicates after: 0
+New dataset shape: (269731, 17)
+
+
+--- Original cell 26 ---
+                           Age      Height      Weight
+Sport                                                 
+Aeronautics           0.000000  100.000000  100.000000
+Alpinism             36.000000  100.000000  100.000000
+Roque                25.000000  100.000000  100.000000
+Basque Pelota         0.000000  100.000000  100.000000
+Cricket              25.000000  100.000000  100.000000
+Croquet              21.052632  100.000000  100.000000
+Military Ski Patrol  20.833333  100.000000  100.000000
+Art Competitions     16.791869   98.585948   99.160407
+Lacrosse             40.000000   96.666667   88.333333
+Polo                  5.263158   95.789474  100.000000
+Motorboating         11.764706   94.117647   94.117647
+Tug-Of-War           25.882353   85.294118   69.411765
+Racquets              0.000000   83.333333  100.000000
+Jeu De Paume          0.000000   81.818182  100.000000
+Rugby                29.629630   61.728395   81.481481
+
+--- Original cell 27 ---
+                Age     Height     Weight
+Medal_Won                                
+0          3.734144  21.792580  22.704482
+1          1.830433  21.874686  23.423514
+
+--- Original cell 28 ---
+Target distribution after removing duplicates:
+Medal_Won
+0    229959
+1     39772
+Name: count, dtype: int64
+
+Percentage distribution:
+Medal_Won
+0    85.254939
+1    14.745061
+Name: proportion, dtype: float64
+
+
+--- Original cell 30 ---
+['ID',
+ 'Name',
+ 'Sex',
+ 'Age',
+ 'Height',
+ 'Weight',
+ 'Team',
+ 'NOC',
+ 'Games',
+ 'Year',
+ 'Season',
+ 'City',
+ 'Sport',
+ 'Event',
+ 'Medal',
+ 'Medal_Status',
+ 'Medal_Won']
+
+--- Original cell 31 ---
+Feature dataset shape: (269731, 9)
+Target dataset shape: (269731,)
+
+
+--- Original cell 31 ---
+  Sex   Age  Height  Weight  NOC  Year  Season          Sport  \
+0   M  24.0   180.0    80.0  CHN  1992  Summer     Basketball   
+1   M  23.0   170.0    60.0  CHN  2012  Summer           Judo   
+2   M  24.0     NaN     NaN  DEN  1920  Summer       Football   
+3   M  34.0     NaN     NaN  DEN  1900  Summer     Tug-Of-War   
+4   F  21.0   185.0    82.0  NED  1988  Winter  Speed Skating   
+
+                              Event  
+0       Basketball Men's Basketball  
+1      Judo Men's Extra-Lightweight  
+2           Football Men's Football  
+3       Tug-Of-War Men's Tug-Of-War  
+4  Speed Skating Women's 500 metres  
+
+--- Original cell 32 ---
+        Missing Values  Missing Percentage
+Sex                  0                0.00
+Age               9315                3.45
+Height           58814               21.80
+Weight           61527               22.81
+NOC                  0                0.00
+Year                 0                0.00
+Season               0                0.00
+Sport                0                0.00
+Event                0                0.00
+
+
+--- Original cell 33 ---
+Training data shape: (233830, 9)
+Testing data shape: (35901, 9)
+
+Training years:
+1896 - 2008
+
+Testing years:
+2010 - 2016
+
+
+--- Original cell 34 ---
+Training target distribution:
+Medal_Won
+0    199139
+1     34691
+Name: count, dtype: int64
+
+Training percentages:
+Medal_Won
+0    85.16
+1    14.84
+Name: proportion, dtype: float64
+
+Testing target distribution:
+Medal_Won
+0    30820
+1     5081
+Name: count, dtype: int64
+
+Testing percentages:
+Medal_Won
+0    85.85
+1    14.15
+Name: proportion, dtype: float64
+
+
+--- Original cell 35 ---
+Preprocessing pipeline created successfully!
+
+
+--- Original cell 36 ---
+Training shape: (233830, 1030)
+Testing shape: (35901, 1030)
+
+
+--- Original cell 37 ---
+Model training completed!
+
+
+--- Original cell 38 ---
+Predictions completed!
+
+
+--- Original cell 39 ---
+Accuracy: 0.7325422690175761
+Precision: 0.2957071848169905
+Recall: 0.643967722889195
+F1 Score: 0.405301622692927
+ROC-AUC: 0.7550314751767633
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.93      0.75      0.83     30820
+           1       0.30      0.64      0.41      5081
+
+    accuracy                           0.73     35901
+   macro avg       0.61      0.70      0.62     35901
+weighted avg       0.84      0.73      0.77     35901
+
+
+Confusion Matrix:
+[[23027  7793]
+ [ 1809  3272]]
+
+
+--- Original cell 40 ---
+<Figure size 600x400 with 2 Axes>
+
+--- Original cell 41 ---
+Baseline Accuracy: 0.8584719088604774
+Baseline Medal Recall: 0.0
+
+
+--- Original cell 42 ---
+<Figure size 900x600 with 1 Axes>
+
+--- Original cell 43 ---
+<Figure size 700x500 with 1 Axes>
+
+--- Original cell 46 ---
+                 Model  Accuracy  Precision    Recall  F1 Score   ROC-AUC
+0  Logistic Regression  0.732542   0.295707  0.643968  0.405302  0.755031
+1        Decision Tree  0.799532   0.301426  0.316080  0.308579  0.677190
+2        Random Forest  0.742793   0.270070  0.480024  0.345663  0.713361
+
+--- Original cell 47 ---
+<Figure size 1100x600 with 1 Axes>
